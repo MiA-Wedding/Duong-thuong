@@ -49,7 +49,7 @@ const WEDDING_CONFIG = {
     groomSide: {
       avatar: "assets/g1.jpg",
       name: "Tuấn Dương ",
-      parents: "Bố: Nguyễn Quang Tuấn<br>Mẹ: ĐLê Thị Vân",
+      parents: "Bố: Nguyễn Quang Tuấn<br>Mẹ: Lê Thị Vân",
       address: "Địa chỉ: TDP Xuân Hoà - Phường Tự Lạn - Bắc Ninh	"
     },
     brideSide: {
